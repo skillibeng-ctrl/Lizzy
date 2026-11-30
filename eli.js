@@ -22,10 +22,10 @@ let PRODUCTS = [];
 
 const titleCase = s => s.replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
 function normalize(p) {
-  if (!p.title) return p; // already in our shape (products.json)
+  if (!p.title) return { src: 'local', ...p }; // already in our shape (products.json)
   const price = Math.round(p.price * USD_TO_NGN / 100) * 100; // DummyJSON shape
   const old = Math.round(price / (1 - (p.discountPercentage || 0) / 100) / 100) * 100;
-  return { id: p.id, name: p.title, cat: titleCase(p.category), price, old, img: p.thumbnail, alt: (p.images || [])[1] };
+  return { id: p.id, name: p.title, cat: titleCase(p.category), price, old, img: p.thumbnail, alt: (p.images || [])[1], src: 'api' };
 }
 function parseCSV(text) {
   const rows = []; let row = [], cell = '', q = false;
@@ -44,7 +44,7 @@ function parseCSV(text) {
 function fromSheet(r) { // columns: id, name, category, price, old_price, image, image2
   const price = Number(String(r.price).replace(/[^\d.]/g, ''));
   const old = Number(String(r.old_price).replace(/[^\d.]/g, '')) || price;
-  return { id: Number(r.id), name: r.name, cat: r.category, price, old, img: r.image, alt: r.image2 || undefined };
+  return { id: Number(r.id), name: r.name, cat: r.category, price, old, img: r.image, alt: r.image2 || undefined, src: 'local' };
 }
 async function loadOne(src) {
   const r = await fetch(src);
@@ -80,11 +80,11 @@ function renderGrid() {
   const list = PRODUCTS.filter(p => (cat === 'All' || p.cat === cat) && (!q || (p.name + ' ' + p.cat).toLowerCase().includes(q)));
   $('#grid').innerHTML = list.map(p => `
     <article class="card">
-      <div class="thumb">
+      <a class="thumb" href="product.html?id=${p.id}&s=${p.src || 'local'}" aria-label="View ${esc(p.name)}">
         ${p.old > p.price ? `<span class="off">-${Math.round((1 - p.price / p.old) * 100)}%</span>` : ''}
         ${imgTag(p.img, p.name)}${p.alt ? imgTag(p.alt, p.name + ' alternate view') : ''}
-      </div>
-      <h3>${esc(p.name)}</h3>
+      </a>
+      <h3><a href="product.html?id=${p.id}&s=${p.src || 'local'}">${esc(p.name)}</a></h3>
       <span class="cat">${p.cat}</span>
       <div class="price">${naira(p.price)}${p.old > p.price ? `<s>${naira(p.old)}</s>` : ''}</div>
       <button class="add" data-add="${p.id}">Add to cart</button>
