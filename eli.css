@@ -153,3 +153,7 @@ h1,h2,h3,.logo{font-family:'Bricolage Grotesque',sans-serif;letter-spacing:-.02e
   .burger{grid-column:1;grid-row:1}
   .mega{display:none}
 }
+
+a.icon{display:grid;place-items:center}
+a.thumb{display:block}
+.card h3 a:hover{text-decoration:underline}
