@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product | DijaahLizzy</title>
+  <meta name="description" content="Product details.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main>
+<div id="crumbs-wrap" class="wrap"></div>
+<div id="state" class="center" style="padding:90px 20px"><p style="color:var(--muted)">Loading product…</p></div>
+<section id="pd" class="wrap pd" hidden>
+  <div class="gal"><div class="main"><img id="main-img" alt=""></div><div id="thumbs" class="thumbs"></div></div>
+  <div>
+    <p class="crumbs"><a href="eli.html#shop">Shop</a> / <span id="cat"></span></p>
+    <h1 id="name"></h1>
+    <p class="stars" id="stars" hidden></p>
+    <p class="pp"><span id="price"></span><s id="old" hidden></s><span class="off" id="off" hidden></span></p>
+    <p class="stock" id="stock"></p>
+    <p class="desc" id="desc"></p>
+    <div class="buy">
+      <div class="qty"><button id="dec" aria-label="Decrease">−</button><span id="q">1</span><button id="inc" aria-label="Increase">+</button></div>
+      <button class="btn" id="add">Add to cart</button>
+      <button class="btn ghost" id="now">Buy now</button>
+    </div>
+    <p><a id="ask" href="#" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Ask about this item</a></p>
+    <ul class="trust">
+      <li><i class="fa-solid fa-truck-fast"></i>Delivery across Nigeria. <a href="delivery.html">See fees</a></li>
+      <li><i class="fa-solid fa-rotate-left"></i>7-day returns. <a href="returns.html">Read policy</a></li>
+      <li><i class="fa-solid fa-lock"></i>Secure payment with Paystack</li>
+    </ul>
+  </div>
+</section>
+</main>
+<div id="site-footer"></div>
+<script src="site.js"></script>
+<script src="product.js"></script>
+
+</body>
+</html> 

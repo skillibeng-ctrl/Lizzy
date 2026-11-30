@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | DijaahLizzy</title>
+  <meta name="description" content="Talk to DijaahLizzy on WhatsApp, phone or email.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main>
+<article class="page">
+<h1>Contact us</h1>
+<p class="lead">We usually reply within a few hours.</p>
+<div class="cards">
+<div class="cc"><i class="fa-brands fa-whatsapp"></i><h3>WhatsApp</h3><p><a data-c="whatsapp" href="#" target="_blank" rel="noopener">Chat with us</a></p></div>
+<div class="cc"><i class="fa-solid fa-phone"></i><h3>Phone</h3><p><a data-c="phone" href="#"></a></p></div>
+<div class="cc"><i class="fa-solid fa-envelope"></i><h3>Email</h3><p><a data-c="email" href="#"></a></p></div>
+<div class="cc"><i class="fa-solid fa-location-dot"></i><h3>Visit us</h3><p data-c="address"></p><p data-c="hours"></p></div>
+</div>
+<h2>Send a message</h2>
+<form id="cf" novalidate>
+<div class="field"><label for="n">Your name</label><input id="n" autocomplete="name"></div>
+<div class="field"><label for="m">Message</label><textarea id="m"></textarea></div>
+<p id="cmsg" role="alert" style="color:var(--bad);margin-bottom:10px"></p>
+<button class="btn" type="submit">Send on WhatsApp</button>
+</form>
+</article>
+</main>
+<div id="site-footer"></div>
+<script src="site.js"></script>
+<script>
+document.getElementById('cf').addEventListener('submit', e => {
+  e.preventDefault();
+  const n = document.getElementById('n').value.trim(), m = document.getElementById('m').value.trim();
+  if (!n || !m) { document.getElementById('cmsg').textContent = 'Please add your name and a message.'; return; }
+  window.open('https://wa.me/' + SITE.whatsapp + '?text=' + encodeURIComponent('Hello, I am ' + n + '.\n' + m), '_blank', 'noopener');
+});
+</script>
+
+</body>
+</html>

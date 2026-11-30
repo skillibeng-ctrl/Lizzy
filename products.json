@@ -1,0 +1,6 @@
+[
+  {"id":1,"title":"Ceramic Flower Pot","price":25,"image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn4nq6PwuQ-WY2rIUcahqltFoOTR6rnhN7Rw&s","rating":4.5,"reviews":128,"inStock":true},
+  {"id":2,"title":"Modern Table Lamp","price":45,"image":"https://m.media-amazon.com/images/I/61H49SeYn3L._AC_UF894,1000_QL80_.jpg","rating":4.8,"reviews":212,"inStock":false},
+  {"id":3,"title":"Soft Cotton Rug","price":60,"image":"https://media.diy.com/is/image/KingfisherDigital/hush-hand-loomed-soft-cotton-rug-in-muted-colours-60-x-90-cm-natural~5060809652263_02c_MP?$MOB_PREV$&$width=600&$height=600","rating":4.2,"reviews":89,"inStock":true},
+  {"id":4,"title":"Glass Vase","price":30,"image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVHCXc3IrqEX4Igr08MVYUv4DcpPFRx4iaSA&s","rating":4.7,"reviews":54,"inStock":true}
+]

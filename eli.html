@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DijaahLizzy – Home Essentials</title>
+  <meta name="description" content="Curtains, mirrors, furniture and appliances for the home. Delivery across Nigeria.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="eli.css">
+</head>
+<body>
+  <div class="top" id="topbar">
+    <div class="promo"><span>Free delivery in Lagos on orders over ₦75,000</span></div>
+    <header class="nav" id="nav">
+      <div class="wrap nav-in">
+        <button id="burger" class="icon burger" aria-label="Open menu" aria-controls="sheet" aria-expanded="false"><i class="fa-solid fa-bars-staggered"></i></button>
+        <a href="#top" class="logo"><i class="fa-solid fa-couch"></i>DijaahLizzy</a>
+        <nav class="menu" aria-label="Main">
+          <button id="megaBtn" class="link has-mega" aria-expanded="false" aria-controls="mega">Shop <i class="fa-solid fa-chevron-down"></i></button>
+          <a class="link" href="#shop" data-cat="All">Best sellers</a>
+          <a class="link hot" href="#shop" data-cat="All">Deals</a>
+          <a class="link" href="#contact">Contact</a>
+        </nav>
+        <div class="actions">
+          <a id="accountBtn" class="icon" href="form.html" aria-label="Log in or sign up" title="Log in"><i class="fa-regular fa-user"></i></a>
+          <button id="searchBtn" class="icon" aria-label="Search products"><i class="fa-solid fa-magnifying-glass"></i></button>
+          <button id="cartBtn" class="icon" aria-label="Open cart"><i class="fa-solid fa-bag-shopping"></i><span id="badge" class="badge" hidden>0</span></button>
+        </div>
+      </div>
+      <div id="mega" class="mega" aria-label="Shop categories">
+        <div class="wrap mega-in">
+          <div class="col"><a class="head" href="#shop" data-cat="Furniture">Furniture</a><a href="#shop" data-q="Coffee Table">Coffee tables</a></div>
+          <div class="col"><a class="head" href="#shop" data-cat="Decor">Decor</a><a href="#shop" data-q="Curtains">Curtains</a><a href="#shop" data-q="Wall Mirror">Wall mirrors</a><a href="#shop" data-q="Remote Holder">Remote holders</a></div>
+          <div class="col"><a class="head" href="#shop" data-cat="Bedding">Bedding &amp; soft furnishings</a><a href="#shop" data-q="Throw Blanket">Throw blankets</a><a href="#shop" data-q="Cushions">Cushions</a></div>
+          <div class="col"><a class="head" href="#shop" data-cat="Appliances">Appliances</a><a href="#shop" data-q="Diffuser">Diffusers</a><a href="#shop" data-q="Air Purifier">Air purifiers</a></div>
+          <a class="feat" href="#shop" data-cat="Furniture">
+            <img src="https://m.media-amazon.com/images/I/51vVVrBk31L._AC_US750_.jpg" alt="" onerror="this.style.display='none'">
+            <span>Furniture<small>Start with the centrepiece</small></span>
+          </a>
+        </div>
+      </div>
+    </header>
+  </div>
+
+  <div id="sheet" class="sheet" aria-hidden="true">
+    <div class="sheet-head"><span class="logo"><i class="fa-solid fa-couch"></i>DijaahLizzy</span><button id="sheetClose" class="icon" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button></div>
+    <nav class="sheet-nav">
+      <a href="#shop" data-cat="All">Shop all</a>
+      <a href="#shop" data-cat="Furniture">Furniture</a>
+      <a href="#shop" data-cat="Decor">Decor</a>
+      <a href="#shop" data-cat="Bedding">Bedding</a>
+      <a href="#shop" data-cat="Appliances">Appliances</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="sheet-wa" href="https://wa.me/2348000000000" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Chat with us</a>
+  </div>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <h1>Make the room feel finished.</h1>
+        <p>Curtains, mirrors, tables and small appliances, picked for Nigerian homes and delivered to your door.</p>
+        <form id="searchForm" class="search" role="search">
+          <input id="searchInput" type="search" placeholder="Search curtains, mirrors, purifiers…" autocomplete="off" aria-label="Search products">
+          <button aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </form>
+      </div>
+      <div class="marquee" aria-label="Popular items">
+        <div class="track"><button data-q="Souvenirs">Souvenirs</button><button data-q="Rechargeable Fan">Rechargeable Fan</button><button data-q="Long Mirror 40×60">Long Mirror 40×60</button><button data-q="Glass Gas Cooker">Glass Gas Cooker</button><button data-q="Spoon">Spoon</button><button data-q="Knife">Knife</button><button data-q="Fork">Fork</button><button data-q="Blender">Blender</button><button data-q="Pot Set">Pot Set</button><button data-q="Kettle">Kettle</button><button data-q="Toaster">Toaster</button><button data-q="Microwave">Microwave</button></div>
+        <div class="track" aria-hidden="true"><button tabindex="-1" data-q="Souvenirs">Souvenirs</button><button tabindex="-1" data-q="Rechargeable Fan">Rechargeable Fan</button><button tabindex="-1" data-q="Long Mirror 40×60">Long Mirror 40×60</button><button tabindex="-1" data-q="Glass Gas Cooker">Glass Gas Cooker</button><button tabindex="-1" data-q="Spoon">Spoon</button><button tabindex="-1" data-q="Knife">Knife</button><button tabindex="-1" data-q="Fork">Fork</button><button tabindex="-1" data-q="Blender">Blender</button><button tabindex="-1" data-q="Pot Set">Pot Set</button><button tabindex="-1" data-q="Kettle">Kettle</button><button tabindex="-1" data-q="Toaster">Toaster</button><button tabindex="-1" data-q="Microwave">Microwave</button></div>
+      </div>
+    </section>
+
+    <section id="shop" class="wrap shop">
+      <div class="shop-head">
+        <h2>Shop the collection</h2>
+        <p id="count" class="muted" aria-live="polite"></p>
+      </div>
+      <div id="chips" class="chips" role="tablist"></div>
+      <div id="grid" class="grid"></div>
+      <p id="empty" class="empty" hidden>No products match your search. Try another word or clear the filter.</p>
+    </section>
+
+    <section class="wrap perks">
+      <div><i class="fa-solid fa-truck-fast"></i><h3>Nationwide delivery</h3><p>Lagos in 1–2 days, other states in 3–5.</p></div>
+      <div><i class="fa-solid fa-rotate-left"></i><h3>7-day returns</h3><p>Unused items go back, no questions.</p></div>
+      <div><i class="fa-solid fa-lock"></i><h3>Pay on delivery</h3><p>Available in Lagos and Abuja.</p></div>
+    </section>
+  </main>
+
+  <footer id="contact" class="foot">
+    <div class="wrap foot-in">
+      <div>
+        <h2>DijaahLizzy</h2>
+        <p>Home essentials for people who like their space to feel cared for.</p>
+        <div class="social">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://wa.me/2348000000000" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div><h3>Shop</h3><a href="#shop" data-cat="Furniture">Furniture</a><a href="#shop" data-cat="Decor">Decor</a><a href="#shop" data-cat="Bedding">Bedding</a><a href="#shop" data-cat="Appliances">Appliances</a></div>
+      <div><h3>Help</h3><a href="#">Delivery</a><a href="#">Returns</a><a href="#">Contact us</a></div>
+    </div>
+    <p class="copy">© <span id="year"></span> DijaahLizzy. All rights reserved.</p>
+  </footer>
+
+  <div id="overlay" class="overlay"></div>
+  <aside id="drawer" class="drawer" aria-label="Cart" aria-hidden="true">
+    <div class="drawer-head"><h2>Your cart</h2><button id="closeCart" class="icon" aria-label="Close cart"><i class="fa-solid fa-xmark"></i></button></div>
+    <div id="items" class="items"></div>
+    <div class="drawer-foot">
+      <div class="total"><span>Total</span><strong id="total">₦0</strong></div>
+      <button id="checkout" class="btn">Checkout</button>
+    </div>
+  </aside>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.39.0/dist/umd/supabase.js"></script>
+  <script src="supabase-config.js"></script>
+  <script src="eli.js"></script>
+</body>
+</html>

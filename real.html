@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cart – Home Essential Hubs</title>
+  <link rel="stylesheet" href="real.css"/>
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <h1>Your Cart</h1>
+      <a href="cart.html" class="back-link">← Keep Shopping</a>
+    </div>
+  </header>
+  <main>
+    <div id="empty-cart" class="empty-state hidden">
+      <div class="empty-icon">🛒</div>
+      <h2>Your cart is empty</h2>
+      <p>Add some items to get started</p>
+      <a href="eli.html" class="btn-primary">Start Shopping</a>
+    </div>
+
+    <div id="cart-content" class="hidden">
+      <ul id="cart-list"></ul>
+      
+      <div class="cart-summary">
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <span>$<span id="subtotal-amount">0</span></span>
+        </div>
+        <div class="summary-row">
+          <span>Shipping</span>
+          <span id="shipping-amount">Free</span>
+        </div>
+        <div class="summary-row total">
+          <span>Total</span>
+          <span>$<span id="total-amount">0</span></span>
+        </div>
+        <button id="checkout-btn" class="btn-primary checkout-btn">Proceed to Checkout</button>
+      </div>
+    </div>
+  </main>
+  <script src="real.js"></script>
+</body>
+</html>

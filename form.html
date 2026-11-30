@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Log in or create your DijaahLizzy account.">
+  <title>Login or Sign up | DijaahLizzy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="correct.css">
+</head>
+<body>
+<main class="auth">
+  <aside class="art">
+    <a href="eli.html" class="logo"><i class="fa-solid fa-couch"></i>DijaahLizzy</a>
+    <div>
+      <h2>Your home, sorted.</h2>
+      <ul>
+        <li><i class="fa-solid fa-check"></i>Save your cart across devices</li>
+        <li><i class="fa-solid fa-check"></i>Track your orders</li>
+        <li><i class="fa-solid fa-check"></i>Faster checkout every time</li>
+      </ul>
+    </div>
+  </aside>
+
+  <section class="card">
+    <a class="back" href="eli.html"><i class="fa-solid fa-arrow-left"></i> Back to store</a>
+
+    <div class="tabs" role="tablist" aria-label="Authentication">
+      <button type="button" class="tab active" id="login-tab-btn" role="tab" aria-selected="true" aria-controls="login-form">Login</button>
+      <button type="button" class="tab" id="signup-tab-btn" role="tab" aria-selected="false" aria-controls="signup-form">Sign up</button>
+    </div>
+
+    <p id="config-warning" class="notice" hidden>Setup needed: add your Supabase URL and key in <code>supabase-config.js</code>.</p>
+
+    <form id="login-form" class="form" novalidate>
+      <div class="title"><h1>Welcome back</h1><p>Log in to continue shopping.</p></div>
+      <div class="field">
+        <label for="login-email">Email</label>
+        <input type="email" id="login-email" placeholder="you@example.com" autocomplete="email" required>
+        <p class="error-message" id="login-email-error" role="alert"></p>
+      </div>
+      <div class="field">
+        <label for="login-password">Password</label>
+        <div class="pw">
+          <input type="password" id="login-password" placeholder="Your password" autocomplete="current-password" required>
+          <button type="button" class="eye" data-toggle="login-password" aria-label="Show password"><i class="fa-regular fa-eye"></i></button>
+        </div>
+        <p class="error-message" id="login-password-error" role="alert"></p>
+      </div>
+      <button type="button" class="linkbtn" id="forgot-btn">Forgot password?</button>
+      <button type="submit" class="btn" id="login-btn">Login</button>
+      <p class="form-message" id="login-message" role="alert"></p>
+    </form>
+
+    <form id="signup-form" class="form hidden" novalidate>
+      <div class="title"><h1>Create account</h1><p>It takes less than a minute.</p></div>
+      <div class="field">
+        <label for="signup-username">Username</label>
+        <input type="text" id="signup-username" placeholder="Choose a username" autocomplete="username" maxlength="30" required>
+        <p class="error-message" id="signup-username-error" role="alert"></p>
+      </div>
+      <div class="field">
+        <label for="signup-email">Email</label>
+        <input type="email" id="signup-email" placeholder="you@example.com" autocomplete="email" required>
+        <p class="error-message" id="signup-email-error" role="alert"></p>
+      </div>
+      <div class="field">
+        <label for="signup-password">Password</label>
+        <div class="pw">
+          <input type="password" id="signup-password" placeholder="At least 8 characters" autocomplete="new-password" required>
+          <button type="button" class="eye" data-toggle="signup-password" aria-label="Show password"><i class="fa-regular fa-eye"></i></button>
+        </div>
+        <div class="meter"><span id="meter-bar"></span></div>
+        <p class="hint" id="meter-text"></p>
+        <p class="error-message" id="signup-password-error" role="alert"></p>
+      </div>
+      <div class="field">
+        <label for="signup-confirm-password">Confirm password</label>
+        <input type="password" id="signup-confirm-password" placeholder="Type it again" autocomplete="new-password" required>
+        <p class="error-message" id="signup-confirm-password-error" role="alert"></p>
+      </div>
+      <button type="submit" class="btn" id="signup-btn">Create account</button>
+      <p class="form-message" id="signup-message" role="alert"></p>
+    </form>
+
+    <form id="reset-form" class="form hidden" novalidate>
+      <div class="title"><h1>New password</h1><p>Choose a new password for your account.</p></div>
+      <div class="field">
+        <label for="reset-password">New password</label>
+        <input type="password" id="reset-password" placeholder="At least 8 characters" autocomplete="new-password" required>
+        <p class="error-message" id="reset-password-error" role="alert"></p>
+      </div>
+      <button type="submit" class="btn" id="reset-btn">Save password</button>
+      <p class="form-message" id="reset-message" role="alert"></p>
+    </form>
+  </section>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.39.0/dist/umd/supabase.js"></script>
+<script src="supabase-config.js"></script>
+<script src="from.js"></script>
+</body>
+</html>

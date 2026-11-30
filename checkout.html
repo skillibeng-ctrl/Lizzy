@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout | DijaahLizzy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="checkout.css">
+</head>
+<body>
+<header class="bar">
+  <div class="wrap bar-in">
+    <a href="eli.html" class="logo"><i class="fa-solid fa-couch"></i>DijaahLizzy</a>
+    <span class="secure"><i class="fa-solid fa-lock"></i> Secure checkout</span>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="empty" class="state" hidden>
+    <i class="fa-solid fa-bag-shopping"></i>
+    <h1>Your cart is empty</h1>
+    <p>Add something you like, then come back here.</p>
+    <a class="btn inline" href="eli.html#shop">Continue shopping</a>
+  </section>
+
+  <section id="done" class="state" hidden>
+    <i class="fa-solid fa-circle-check ok"></i>
+    <h1>Thank you, <span id="done-name"></span>!</h1>
+    <p id="done-text"></p>
+    <p class="ref">Order reference: <strong id="done-ref"></strong></p>
+    <a class="btn inline" href="eli.html">Back to store</a>
+  </section>
+
+  <div id="checkout" class="layout" hidden>
+    <form id="form" class="panel" novalidate>
+      <a class="back" href="eli.html"><i class="fa-solid fa-arrow-left"></i> Back to store</a>
+      <h1>Checkout</h1>
+
+      <h2><span>1</span> Contact</h2>
+      <div class="field"><label for="name">Full name</label><input id="name" autocomplete="name" placeholder="Your full name"><p class="err" id="name-err"></p></div>
+      <div class="row">
+        <div class="field"><label for="email">Email</label><input id="email" type="email" autocomplete="email" placeholder="you@example.com"><p class="err" id="email-err"></p></div>
+        <div class="field"><label for="phone">Phone</label><input id="phone" type="tel" autocomplete="tel" placeholder="0803 000 0000"><p class="err" id="phone-err"></p></div>
+      </div>
+
+      <h2><span>2</span> Delivery</h2>
+      <div class="field"><label for="address">Street address</label><input id="address" autocomplete="street-address" placeholder="House number and street"><p class="err" id="address-err"></p></div>
+      <div class="row">
+        <div class="field"><label for="city">City / Area</label><input id="city" autocomplete="address-level2" placeholder="e.g. Ikeja"><p class="err" id="city-err"></p></div>
+        <div class="field"><label for="state">State</label><select id="state" autocomplete="address-level1"></select><p class="err" id="state-err"></p></div>
+      </div>
+      <div class="field"><label for="notes">Delivery notes <small>(optional)</small></label><input id="notes" placeholder="Landmark, gate code, preferred time"></div>
+
+      <h2><span>3</span> Payment</h2>
+      <div class="pays" role="radiogroup" aria-label="Payment method">
+        <label class="pay"><input type="radio" name="pay" value="online"><i class="fa-solid fa-credit-card"></i><b>Pay online</b><small>Card, bank transfer or USSD</small></label>
+        <label class="pay"><input type="radio" name="pay" value="cod"><i class="fa-solid fa-hand-holding-dollar"></i><b>Pay on delivery</b><small id="cod-note">Lagos and Abuja only</small></label>
+        <label class="pay"><input type="radio" name="pay" value="whatsapp"><i class="fa-brands fa-whatsapp"></i><b>Order on WhatsApp</b><small>We confirm and send account details</small></label>
+      </div>
+      <p class="form-msg" id="msg" role="alert"></p>
+      <button type="submit" class="btn" id="submit">Place order</button>
+    </form>
+
+    <aside class="panel sum">
+      <h2>Order summary</h2>
+      <div id="lines" class="lines"></div>
+      <div class="r"><span>Subtotal</span><span id="sub">₦0</span></div>
+      <div class="r"><span>Delivery</span><span id="ship">Choose a state</span></div>
+      <div class="r total"><span>Total</span><strong id="total">₦0</strong></div>
+      <p class="fine">Free delivery in Lagos on orders over ₦75,000.</p>
+    </aside>
+  </div>
+</main>
+
+<script src="https://js.paystack.co/v1/inline.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.39.0/dist/umd/supabase.js"></script>
+<script src="supabase-config.js"></script>
+<script src="checkout.js"></script>
+</body>
+</html>

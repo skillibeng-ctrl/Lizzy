@@ -1,0 +1,34 @@
+*{margin:0;padding:0;box-sizing:border-box;}
+body{margin:0;padding:10px;font-family:'Poppins',sans-serif;}
+.nav-bar{display:flex;padding:10px;justify-content:space-between;position:sticky;top:0;z-index:1000;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.1);}
+.nav-bar h1{font-size:30px;font-family:'Trebuchet MS','Lucida Sans Unicode','Lucida Grande','Lucida Sans',Arial,sans-serif;}
+.sort{display:flex;align-items:center;gap:25px;}
+.sort h2{font-weight:600;font-family:Georgia,'Times New Roman',Times,serif;}
+.drop{font-size:17px;font-family:'Gill Sans','Gill Sans MT',Calibri,'Trebuchet MS',sans-serif;font-weight:bold;position:relative;}
+.drop summary{cursor:pointer;list-style:none;padding:8px 12px;border:1px solid #ccc;border-radius:6px;background-color:#f9f9f9;width:180px;display:flex;align-items:center;justify-content:space-between;gap:6px;}
+.size-4{width:20px;align-items:center;fill:#555;}
+.dropdown-options{display:none;flex-direction:column;position:absolute;top:100%;left:0;z-index:10;padding:10px;border:1px solid #ccc;border-radius:6px;background-color:white;min-width:180px;}
+.drop[open] .dropdown-options{display:flex;}
+.dropdown-options a{text-decoration:none;color:#333;margin:5px 0;padding:5px;border-radius:4px;font-size:15px;}
+.dropdown-options a:hover{background-color:#f0f0f0;}
+.nav-left{display:flex;align-items:center;gap:25px;}
+.home-btn{text-decoration:none;color:#333;font-size:18px;font-weight:bold;font-family:'Gill Sans','Gill Sans MT',Calibri,'Trebuchet MS',sans-serif;padding:8px 14px;border-radius:6px;transition:background .3s ease,color .3s ease;}
+.home-btn:hover{background-color:#f0f0f0;color:#007bff;}
+.sir{padding:10px;display:flex;justify-content:space-between;}
+.search-box{display:flex;align-items:center;border-bottom:2px solid blueviolet;width:270px;border-radius:7px;padding:5px;gap:8px;border-top:1px solid black;}
+.search-icon{width:20px;height:20px;color:#555;}
+.search-box input{border:none;outline:none;background:transparent;width:100%;height:30px;font-size:14px;color:#333;}
+#cart-badge{ position: relative; cursor: pointer; margin-left: 20px; color: #428ca9; }
+#cart-counter{ position: absolute; top: -10px; right: -10px; background-color: #e74c3c; color: white; border-radius: 50%; width: 20px; height: 20px; font-size: 12px; display: flex; align-items: center; justify-content: center; }
+.filcar{display:flex;gap:20px;align-items:flex-start;}
+.filter-sidebar{width:250px;padding:20px;border:1px solid #ddd;height:fit-content;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,0.05);}
+.main{flex:1;display:flex;flex-direction:column;}
+.filter-section{margin-bottom:20px;}
+.filter-section label{display:block;margin-bottom:10px;font-weight:bold;}
+input[type=range]{width:100%;}
+.price-labels{display:flex;justify-content:space-between;margin-top:5px;font-size:14px;}
+.category-list{list-style:none;padding:0;}
+.category-list li{margin-bottom:8px;cursor:pointer;}
+.hub{padding:15px;}
+.hub h1{font-size:2.5rem;display:flex;}
+.cards{padding:10px;width:100%;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px;justify-items:center;}.card{width:250px;max-width:250px;height:fit-content;box-shadow:0 4px 10px rgba(0,0,0,0.078);border-radius:10px;overflow:hidden;transition:0.3s ease;position:relative;}.card:hover{transform:translateY(-5px);box-shadow:0 6px 12px rgba(0,0,0,0.1);}.card img{width:100%;height:220px;object-fit:cover;border-radius:10px;}.card h3{font-size:20px;font-weight:800;padding:5px;}.card .category{font-size:12px;color:#555;padding:0 5px;}.card .price-rating{display:flex;justify-content:space-between;align-items:center;padding:0 5px;}.card .price{font-weight:700;font-size:18px;}.card .rating{font-size:14px;color:#f39c12;}.card .description{padding:0 5px 5px 5px;font-size:14px;color:#666;}.card button{background-color:#d58a3a;border:none;border-radius:7px;padding:7px;font-size:16px;cursor:pointer;width:80%;margin:10px auto;display:block;transition:0.3s ease;}.card button:hover:not(.disabled){background-color:#f9a54b;transform:translateY(-3px);}.card .badge{position:absolute;top:10px;padding:5px 8px;border-radius:6px;font-size:12px;color:#fff;}.badge.stock{left:10px;background:#28a745;}.badge.out{left:10px;background:#d63031;}.badge.discount{right:10px;background:#e67e22;}.badge.new{right:10px;top:40px;background:#2980b9;}@media(max-width:1024px){.cards{grid-template-columns:repeat(2,1fr);}}@media(max-width:480px){.cards{grid-template-columns:repeat(1,1fr);}}
