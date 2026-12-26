@@ -157,3 +157,8 @@ h1,h2,h3,.logo{font-family:'Bricolage Grotesque',sans-serif;letter-spacing:-.02e
 a.icon{display:grid;place-items:center}
 a.thumb{display:block}
 .card h3 a:hover{text-decoration:underline}
+.add:disabled{opacity:.45;cursor:not-allowed}
+.add:disabled:hover{background:none;color:var(--forest)}
+/* one photo: zoom on hover. Two photos ("img" + "alt"): swap, as before */
+.thumb img{transition:opacity .3s,transform .5s}
+.card:hover .thumb img:only-of-type{transform:scale(1.1)}
